@@ -42,7 +42,7 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
 .stat{background:#dce3ff;color:#14294d}
 .stat .wrap{display:flex;gap:44px;align-items:center;padding-block:64px}
-.stat img{flex:none}
+.stat img{flex:none;clip-path:inset(4px)}
 .stat h2+p{max-width:36em;margin:14px 0 24px}
 
 footer{background:var(--ink);color:#fff}
